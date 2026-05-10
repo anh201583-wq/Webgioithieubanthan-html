@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Gioithieubanthan</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet"
+    href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+        <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+        <link rel="stylesheet" href="style.css">
+
+        <style>
+            body {
+                font-family: Arial;
+                background-image: url("https://i.postimg.cc/90KrCQKV/photo-1615716175512-6547ed615375.avif");
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+            }
+
+            .main-section{
+                margin-top: 50px;
+            }
+
+
+            .hero-section{
+                background: white;
+                padding: 40px;
+                border-radius: 30px;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            }
+
+
+            .profile-img{
+                width: 100%;
+                height: 300px;
+                object-fit: cover;
+                border-radius: 25px;
+            }
+
+            .intro-box{
+                padding-top: 30px;
+            }
+
+            .intro-box h1{
+                font-size: 50px;
+                font-weight: 700;
+            }
+
+            .intro-box h3{
+                color: #252525;
+                margin-bottom: 20px;
+            }
+
+            .intro-box p{
+                font-size: 16px;
+                line-height: 30px;
+            }
+
+
+            .contact-btn{
+                background: #5b7cfa;
+                color: black;
+                padding: 12px 30px;
+                border-radius: 30px;
+                border: none;
+                margin-top: 15px;
+                font-weight: bold;
+            }
+
+            .contact-btn:hover{
+                background: #3f5de0;
+                color: white;
+            }
+
+
+            .card-section{
+                margin-top: 40px;
+            }
+
+
+            .info-card{
+                background: white;
+                padding: 30px;
+                border-radius: 25px;
+                text-align: center;
+                box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+                min-height: 300px;
+                transition: transform 0.25s ease, box-shadow 0.25s ease;
+            }
+            .info-card:hover{
+                transform: translateY(-5px);
+                box-shadow: 0 20px 45px rgba(0,0,0,0.12);
+            }
+
+            .info-card--skills {
+                background: white;
+            }
+
+            .info-card--hobbies {
+                background: white;
+            }
+
+            .info-card--goals {
+                background: white;
+            }
+
+            .icon{
+                font-size: 40px;
+                color: #5b7cfa;
+                margin-bottom: 20px;
+                background: #f0f0f0; 
+                border-radius: 50%; 
+                width: 80px;
+                height: 80px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 0 auto 20px auto;
+            }
+
+
+            .progress{
+                height: 10px;
+                border-radius: 20px;
+            }
+
+            .progress-bar{
+                background: #5b7cfa;
+            }
+
+            .hobby-item{
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                justify-content: center;
+                margin-bottom: 14px;
+                color: #444;
+                font-weight: 500;
+            }
+
+            .hobby-icon{
+                width: 34px;
+                height: 34px;
+                border-radius: 50%;
+                background: pink;
+                color: white;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 14px;
+            }
+
+            .divider{
+                width: 60px;
+                height: 3px;
+                border: none;
+                margin: 20px auto 0;
+                border-radius: 2px;
+            }
+
+            .divider--info{
+                background: #5b7cfa;
+            }
+
+            .divider--skills{
+                background: rgb(131, 15, 131);
+            }
+
+            .divider--hobbies{
+                background: pink;
+            }
+
+            .divider--goals{
+                background: green;
+            }
+
+            .back-btn {
+            display: block;
+            width: 200px;
+            margin: 20px auto;
+            }
+
+        </style>
+    </head>
+    <body>
+            <div class="container main-section">
+
+                <div class="row hero-section">
+
+                    <div class="col-sm-5">
+
+                        <img src="https://i.postimg.cc/fbvyJNk1/Tuan-Anh.jpg"
+                        class="img-responsive profile-img">
+                        
+                    </div>
+
+                    <div class="col-sm-7 intro-box">
+                        <h4><span style="color: blue;">HELLO EVERYONE 👋</span></h4>
+
+                        <h1><b>I'm Tuấn Anh</b></h1>
+
+                        <h3><span style="color: blue;">Sinh viên công nghệ thông tin</span></h3>
+
+                        <p>Tôi yêu thích thiết kế website,
+                            học lập trình và khám phá công nghệ mới.
+                        </p>
+
+                        <button class="btn contact-btn color">
+                            
+                            <a href="https://anh201583-wq.github.io/Tranglienhe-html/" >Liên hệ với tôi</a>
+                            
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- CARD SECTION -->
+                <div class="row card-section">
+
+                <!-- CARD 1 -->
+                <div class="col-md-3">
+
+                <div class="info-card">
+
+                    <i class="fa fa-user icon"></i>
+
+                    <h3><b>Thông Tin</b></h3>
+                    <p><i class="fa fa-id-card" style="color: #5b7cfa;"></i> Họ và tên: Kiên Anh Tuấn</p>
+
+                    <p><i class="fa fa-calendar" style="color: #5b7cfa;"></i> Năm sinh: 2004</p>
+
+                    <p><i class="fa fa-map-marker" style="color: #5b7cfa;"></i> Quê Quán: Trà Vinh</p>
+
+                    <p><i class="fa fa-graduation-cap" style="color: #5b7cfa;"></i> Nghề nghiệp: Sinh viên IT</p>
+
+                    <hr class="divider divider--info">
+
+                </div>
+
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="col-md-3">
+
+                <div class="info-card info-card--skills">
+
+                    <i class="fa fa-code icon" style="color: rgb(131, 15, 131);"></i>
+
+                    <h3><b>Kỹ Năng</b></h3>
+
+                    <p>HTML</p>
+
+                    <div class="progress" >
+                        <div class="progress-bar"
+                        style="width: 85%">
+                        </div>
+                    </div>
+
+                    <p>CSS</p>
+
+                    <div class="progress">
+                        <div class="progress-bar"
+                        style="width: 70%">
+                        </div>
+                        <hr class="divider" style="color: purple;">
+                    </div>
+
+                    <hr class="divider divider--skills">
+
+                </div>
+
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="col-md-3">
+
+                <div class="info-card info-card--hobbies">
+
+                    <i class="fa fa-heart icon" style="color:pink;"></i>
+
+                    <h3><b>Sở Thích</b></h3>
+
+                    <div class="hobby-item"><span class="hobby-icon"><i class="fa fa-laptop"></i></span> Thiết kế web</div>
+                    <div class="hobby-item"><span class="hobby-icon"><i class="fa fa-plane"></i></span> Du lịch</div>
+                    <div class="hobby-item"><span class="hobby-icon"><i class="fa fa-music"></i></span> Nghe nhạc</div>
+
+                    <hr class="divider divider--hobbies">
+
+                </div>
+
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="col-md-3">
+
+                <div class="info-card info-card--goals">
+
+                    <i class="fa fa-rocket icon" style="color: green;"></i>
+
+                    <h3><b>Mục Tiêu</b></h3>
+
+                    <p>
+                        Trở thành Front-end Developer
+                    </p>
+
+                    <hr class="divider divider--goals">
+
+                            </div>
+
+                         </div>
+
+                    </div>
+
+                </div>
+                <!-- NÚT QUAY LẠI -->
+                    <a href="https://anh201583-wq.github.io/TrangBaiTap-html/" class="btn btn-primary back-btn">
+                        ← Quay lại Trang Bài Tập
+                    </a>
+       
+        </body>
+</html>
